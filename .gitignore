@@ -1,0 +1,10 @@
+# DrewbIT — public repo exclusions
+# Bank & financial documents stay private and out of version control.
+bank-proposal/
+private/
+out/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*

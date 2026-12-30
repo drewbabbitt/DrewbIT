@@ -10,6 +10,7 @@ Founded by **Drew Babbitt**. DrewbIT designs, builds, and operates automation th
 | --- | --- |
 | `DrewbIT-Blueprint.drawio` | 90-day build-out blueprint (open in [draw.io](https://app.diagrams.net)) |
 | `poc-invoice-automation/` | **Runnable proof of concept** — AP invoice intake & match bot |
+| `SOURCES.md` | Sources, tools & provenance — every artifact's origin, cited |
 
 ## The plan (summary)
 

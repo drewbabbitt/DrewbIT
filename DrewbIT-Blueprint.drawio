@@ -28,7 +28,7 @@
         <mxCell id="a11" value="&lt;b&gt;GitHub org — DrewbIT&lt;/b&gt;&lt;br&gt;automation-toolkit · homelab-as-code&lt;br&gt;case-studies · drewb.it site&lt;br&gt;&lt;i&gt;public from day one&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#10b981;fontSize=12;align=left;spacing=10;" vertex="1" parent="1">
           <mxGeometry x="60" y="210" width="440" height="105" as="geometry" />
         </mxCell>
-        <mxCell id="a12" value="&lt;b&gt;Clean-Separation Audit&lt;/b&gt;&lt;br&gt;read IP-assignment + moonlighting clauses&lt;br&gt;own time · own hardware · own accounts&lt;br&gt;zero SPARK code/data in personal repos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff1f2;strokeColor=#f43f5e;fontSize=12;align=left;spacing=10;" vertex="1" parent="1">
+        <mxCell id="a12" value="&lt;b&gt;Clean-Separation Audit&lt;/b&gt;&lt;br&gt;read IP-assignment + moonlighting clauses&lt;br&gt;own time · own hardware · own accounts&lt;br&gt;zero employer code/data in personal repos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff1f2;strokeColor=#f43f5e;fontSize=12;align=left;spacing=10;" vertex="1" parent="1">
           <mxGeometry x="60" y="325" width="440" height="105" as="geometry" />
         </mxCell>
         <mxCell id="a13" value="&lt;b&gt;Business Model Canvas&lt;/b&gt;&lt;br&gt;SMB AI &amp;amp; workflow-automation services&lt;br&gt;ICP · channels · pricing hypotheses" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f59e0b;fontSize=12;align=left;spacing=10;" vertex="1" parent="1">
@@ -68,7 +68,7 @@
         <mxCell id="a33" value="&lt;b&gt;Pipeline&lt;/b&gt;&lt;br&gt;5 named prospects&lt;br&gt;first outbound touches" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f59e0b;fontSize=12;align=left;spacing=10;" vertex="1" parent="1">
           <mxGeometry x="1100" y="440" width="440" height="105" as="geometry" />
         </mxCell>
-        <mxCell id="a34" value="&lt;b&gt;Exit-ready test&lt;/b&gt;&lt;br&gt;monthly revenue ≥ run rate&lt;br&gt;SPARK = optional, never a dependency" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f59e0b;fontSize=12;align=left;spacing=10;" vertex="1" parent="1">
+        <mxCell id="a34" value="&lt;b&gt;Exit-ready test&lt;/b&gt;&lt;br&gt;monthly revenue ≥ run rate&lt;br&gt;the day job = optional, never a dependency" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f59e0b;fontSize=12;align=left;spacing=10;" vertex="1" parent="1">
           <mxGeometry x="1100" y="555" width="440" height="105" as="geometry" />
         </mxCell>
         <mxCell id="a35" value="&lt;b&gt;MILESTONE&lt;/b&gt; — able to walk: stood up on my own" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;dashed=1;fontSize=12;align=left;spacing=10;" vertex="1" parent="1">
@@ -89,7 +89,7 @@
         </mxCell>
 
         <!-- Hard rule bar -->
-        <mxCell id="hr" value="&lt;b&gt;HARD RULE — CLEAN SEPARATION&lt;/b&gt; — everything DrewbIT lives in own GitHub · own hardware · own hours. Extract training and use cases from SPARK; never let it own the work. If you walk, you walk with a company that was never legally entangled." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff1f2;strokeColor=#f43f5e;strokeWidth=1.5;dashed=1;fontSize=12;align=left;spacing=12;" vertex="1" parent="1">
+        <mxCell id="hr" value="&lt;b&gt;HARD RULE — CLEAN SEPARATION&lt;/b&gt; — everything DrewbIT lives in own GitHub · own hardware · own hours. Extract training and use cases from the day job; never let it own the work. If you walk, you walk with a company that was never legally entangled." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff1f2;strokeColor=#f43f5e;strokeWidth=1.5;dashed=1;fontSize=12;align=left;spacing=12;" vertex="1" parent="1">
           <mxGeometry x="40" y="995" width="1520" height="60" as="geometry" />
         </mxCell>
 
